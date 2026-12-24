@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="StreetAtlas — Python">
+  <title>StreetAtlas — Python</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAAR0ABAAAAAACFQAAAQbAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAZBEICoVUhGcLFgABNgIkAxYEIAWEJgcgDAcbtwbILgbshvoiLJqIA11cHM86Y8uQi/HQ/9znnQmc/Je/SEVQpFExGlub2nUVqjUCUDmWZVe9/79d/n2J520ITeSVZ8UJoO5D6uTTR+hSfqgOCGz3u0mDRCMIJJJAU445SnXDonEeYS2WEb59uQuS/gdIhz3/19SLtMPDWLT4jMfdmqkVBBOYHy3DhyU0/TTgic5tb4PzJt0Jcoh/jsAYkELohECxLhg6RzZ1gZMatk6DGg37xLJ51XNLaAO4QhuxOu/avENDboZJABfY9HgMmVEOkIy4+mHu+QngBXag8+hkE3MROrID0PO/A3Jf7gM72K+0kJiH0J6GJ0oVjYAfL09DbsI8O5WQMQ0QSIg2P0LeBch/AIkK820deildBaZBtsDsUKGTBEWH/nKQBaxLtFuuu+hMwY2F6NM4BQrjvxP0+AviGAD1TTApTd51daPDGziwuC0e9cIiLCCYRBcPM29tB17YDJYsbm9H4nHGSwdNlFxmikUTb+c47iYmNrHYYMg53VtbMNzN7sXyHMbxdIiAP9FEHLJEOTxsMpd2EDJxB0MfzoVGWLoFxoaFl2oQ3tzkIZ2f4E6vr7YtMVEP3sT0TRA4NaEgxhb2HIQLxRcJpyKaCAtDcfSSJShkcKIJF8a2xF69XslBYrvv3s1Xe+NxL774v6XU90zS1xtuLRERri0f4Wg16jMK+a4jKeWZ+bmfk2PuDXT6dvvwze2leTxFBqkZ0gHvJJmyMgSJsdMaph/Th2fqLC0SarPgt3O3hNPUrmXJFtLii1MSOlsGnZoHeCKKljN7BsTehSWc2ghBTmVOUtVc7EF0XBMkF6nMyRdXLFbki5U5ZI0icRNZZ1zhYF5isXbIhRzs8qoOLeDn5o4U+BwiGFRbUkpbzssX5pT40MjQe2YQjl51WCtH/bkWDqWXxE+F5ajTM+pz2ODbyh7FZZNhIwF/YpNTN8JCxu9UOQsYrPqGZmUXFcvXt9tWj8Q8jopNMoQGB3aTzhIXflNjm46tAdVis5rdz5rPXh69vGHecM/OOmcGgECerA/Z2XqRW/F/p6r6Afi0fu8S4NP+6v9XfBqWPNvvEFoJgg/nzbs11InHOCDczxR5F7iiFMhHCiJUJQkIFM/QeYm2h6PCm3qbqEQ9wkd8j2Vh3TdZ6nyUVU6aldX2Ecsaq0hpa49InWBsUdbqfJRNGSvf0TQC1xnpSRjUo0noqMmwUNSUVGgNKLRKFhJqBlbNjAyMUlQy0pFjolhYqRkZhMuUKlOGjJ6ecE6Ed7edfJEGlYpmNOHhx++sYmQywLKXQrhM6UEsXFcOokZZYayNhRc0KLK+uQo96F52434TwsWPGaOZUo2F0qRRUtcC7iGVSsZIL80MpvwQe0wksOUatkXJBEL9W3E6M7sV') format('woff2');}
+    svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .t-reg { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 400; }
+    .t-bold { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 700; }
+    
+    .p-sq { transform-box: fill-box; transform-origin: center; animation: pPop 11s ease-in-out infinite; }
+    .p-body { animation: pFade 11s ease-in-out infinite; }
+    @keyframes pPop {
+      0%, 10% { opacity: 1; transform: scale(1); }
+      15%, 22% { opacity: 0; transform: scale(0.35); }
+      28%, 100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pFade {
+      0%, 10% { opacity: 1; }
+      15%, 21% { opacity: 0.25; }
+      28%, 100% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .resting-on { opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+      .resting-off { opacity: 0 !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="218.5" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  <g class="p-body resting-on">
+        <rect x="28" y="26" width="14" height="14" rx="3" fill="#E1141A"/>
+        <text x="52" y="39" class="t-bold" font-size="18.5" fill="#FBF3EC">StreetAtlas</text>
+        <rect class="p-sq resting-on" style="animation-delay:0.00s" x="544" y="26" width="10" height="10" rx="2" fill="#5A0D12"/><rect class="p-sq resting-on" style="animation-delay:0.08s" x="559" y="26" width="10" height="10" rx="2" fill="#9A1218"/><rect class="p-sq resting-on" style="animation-delay:0.16s" x="574" y="26" width="10" height="10" rx="2" fill="#E1141A"/><rect class="p-sq resting-on" style="animation-delay:0.24s" x="589" y="26" width="10" height="10" rx="2" fill="#FF5A5E"/>
+        <text x="28" y="84" class="t-reg" font-size="14" fill="#A98F8B">CPU-based street photo geolocation with CLIP, regional</text><text x="28" y="108" class="t-reg" font-size="14" fill="#A98F8B">estimates and a Streamlit evaluation dashboard.</text>
+        <line x1="28" y1="138" x2="602" y2="138" stroke="#2E1A1C" stroke-width="1"/>
+        <rect x="28" y="164" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+        <text x="48" y="175" class="t-reg" font-size="13.5" fill="#FBF3EC">Python</text>
+        <g>
+        <rect x="166" y="156" width="54" height="28" rx="5" fill="#211012" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="193" y="174" text-anchor="middle" class="t-reg" font-size="12" fill="#FBF3EC">CLIP</text>
+      </g><g>
+        <rect x="230" y="156" width="108" height="28" rx="5" fill="#211012" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="284" y="174" text-anchor="middle" class="t-reg" font-size="12" fill="#FBF3EC">Geolocation</text>
+      </g><g>
+        <rect x="348" y="156" width="92" height="28" rx="5" fill="#211012" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="394" y="174" text-anchor="middle" class="t-reg" font-size="12" fill="#FBF3EC">Streamlit</text>
+      </g>
+      </g>
+</svg>
