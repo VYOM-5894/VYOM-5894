@@ -1,0 +1,115 @@
+{
+  "username": "VYOM-5894",
+  "shortName": "VYOM",
+  "role": "AI/ML & Full-Stack Engineer building RAG, CV, and interactive web apps",
+  "location": "Varanasi, Uttar Pradesh, India",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "date": "2026-12",
+      "message": "feat: build hybrid RAG, CV & agentic AI systems"
+    },
+    {
+      "date": "2026-12",
+      "message": "learn: MLOps drift monitoring & ONNX INT8 optimization"
+    },
+    {
+      "date": "2026-11",
+      "message": "ship: StreetAtlas CLIP geolocation & Living-ASCII-Portrait"
+    },
+    {
+      "date": "2025-09",
+      "message": "init: start building full-stack & AI projects"
+    }
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "FastAPI",
+    "PyTorch",
+    "LangGraph",
+    "FAISS",
+    "ONNX",
+    "Streamlit",
+    "Docker",
+    "Tailwind CSS",
+    "SQLite",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "StreetAtlas",
+      "url": "https://github.com/VYOM-5894/StreetAtlas",
+      "description": "CPU-based street photo geolocation with CLIP, regional estimates and a Streamlit evaluation dashboard.",
+      "language": "Python",
+      "tags": ["CLIP", "Geolocation", "Streamlit"]
+    },
+    {
+      "name": "agentforge-genai-agents",
+      "url": "https://github.com/VYOM-5894/agentforge-genai-agents",
+      "description": "Multi-step ReAct, LangGraph, tool-use, multimodal & SQLite memory agent.",
+      "language": "Python",
+      "tags": ["LangGraph", "Agents", "GenAI"]
+    },
+    {
+      "name": "visionguard-defect-inspector-cv",
+      "url": "https://github.com/VYOM-5894/visionguard-defect-inspector-cv",
+      "description": "CPU-optimized MobileNetV3 defect inspector with Grad-CAM, FAISS & ONNX INT8.",
+      "language": "Python",
+      "tags": ["Vision", "ONNX", "Grad-CAM"]
+    },
+    {
+      "name": "Living-ASCII-Portrait",
+      "url": "https://github.com/VYOM-5894/Living-ASCII-Portrait",
+      "description": "Interactive ASCII portrait with animated gaze, cursor ripples and three live color palettes.",
+      "language": "JavaScript",
+      "tags": ["ASCII", "Canvas", "Interactive"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@vyom_wadhwani",
+      "url": "https://www.instagram.com/vyom_wadhwani/"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "VYOM-5894",
+      "url": "https://github.com/VYOM-5894"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "vyom-wadhwani",
+      "url": "https://www.linkedin.com/in/vyom-wadhwani/"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "vyomwadhwani11@gmail.com",
+      "url": "mailto:vyomwadhwani11@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
